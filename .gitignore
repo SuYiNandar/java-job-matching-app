@@ -1,0 +1,27 @@
+# Private original project and local data
+.private-original/
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.sqlite*
+*.bak
+.env
+.env.*
+!.env.example
+*credentials*
+*.key
+*.pem
+# Build output and bundled dependencies
+/target/
+*.class
+*.jar
+# IDE and operating system files
+.vscode/
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.DS_Store
+Thumbs.db
